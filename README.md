@@ -10,4 +10,4 @@
 
 标题为 MODEL / Id Card_，底部字标 YesSteveModel 使用视觉字距，右上角为矢量五角星。
 
-main 分支根目录启用 GitHub Pages，发布文件为自包含静态 HTML。素材来源见 ASSET_SOURCES.md。
+main 分支根目录启用 GitHub Pages，线上采用轻量 HTML、可缓存素材包和 WOFF2 字体；完整账号字形按需加载；完整离线单文件单独保留。素材来源见 ASSET_SOURCES.md。
